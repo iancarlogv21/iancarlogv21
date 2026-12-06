@@ -1,18 +1,26 @@
-## Ian Carlo Ventura
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <img src="assets/banner-light.svg" alt="Ian Carlo Ventura, Full-Stack Web Developer" width="100%" />
+</picture>
 
-Full-Stack Web Developer based in Pampanga, Philippines.
-4th-year BSIT student at City College of San Fernando, building web apps and exploring generative AI.
+<p>
+  <a href="https://ianventura.com"><b>Portfolio</b></a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://www.linkedin.com/in/ian-carlo-ventura-18b8a6296/"><b>LinkedIn</b></a>
+</p>
 
-[Portfolio](https://ianventura.com) · [LinkedIn](https://www.linkedin.com/in/ian-carlo-ventura-18b8a6296/)
+4th-year BSIT student at City College of San Fernando. I build full-stack web apps and I'm getting into generative AI: chatbots, assistants, and study tools.
 
-<br />
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <sub>STACK</sub><br /><br />
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code> <code>Node.js</code> <code>Laravel</code> <code>PHP</code> <code>Python</code> <code>MongoDB</code> <code>MySQL</code> <code>Flutter</code>
+    </td>
+    <td valign="top" width="50%">
+      <sub>CURRENTLY</sub><br /><br />
+      Open to OJT / internship and entry-level full-stack roles.<br />
+      Remote, or around Clark and Angeles City.
+    </td>
+  </tr>
+</table>
 
-**Stack**
-
-Next.js · React · TypeScript · Tailwind CSS · Supabase · Node.js · Laravel · PHP · Python · MongoDB · MySQL · Flutter
-
-<br />
-
-**Currently**
-
-Open to OJT / internship and entry-level full-stack roles, remote or around Clark and Angeles City.
+<sub>Projects and case studies live at <a href="https://ianventura.com">ianventura.com</a>.</sub>

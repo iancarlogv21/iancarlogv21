@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#30363d"/></pattern>
+    <linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#0d1117" stop-opacity="1"/><stop offset="0.55" stop-color="#0d1117" stop-opacity="0.2"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="24" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="23" fill="url(#d)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="23" fill="url(#f)"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="72" y="84" font-size="18" fill="#a1a1aa" letter-spacing="2">~/IANCARLOGV21</text>
+  </g>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="70" y="160" font-size="64" font-weight="700" fill="#f4f4f5" letter-spacing="-1.5">Ian Carlo Ventura</text>
+    <text x="72" y="208" font-size="26" fill="#a1a1aa">Full-Stack Web Developer  &#183;  Pampanga, Philippines</text>
+  </g>
+  <g transform="translate(72 238)">
+    <rect width="178" height="38" rx="19" fill="#f4f4f5"/>
+    <circle cx="22" cy="19" r="5" fill="#16a34a"/>
+    <text x="38" y="25" font-size="16" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1">OPEN TO WORK</text>
+  </g>
+</svg>
